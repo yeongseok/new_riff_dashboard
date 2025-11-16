@@ -258,7 +258,7 @@ with colY:
     step = st.select_slider("Discount Grid Step", [0.01, 0.02, 0.05, 0.1], value=0.02)
 with colZ:
     enforce_min_k = st.checkbox("Enforce Minimum Barter Coefficient (k ≥ Multiple)", True)
-    k_min = st.number_input("Minimum k (Multiple)", 0.0, 10.0, 3.0, 0.1) if enforce_min_k else 0.0
+    k_min = st.number_input("Minimum k (Multiple)", 0.0, 10.0, 1.1, 0.1) if enforce_min_k else 0.0
 
 st.markdown("---")
 

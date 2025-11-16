@@ -253,7 +253,7 @@ st.markdown("### Optimization Settings")
 
 colX, colY, colZ = st.columns(3)
 with colX:
-    max_discount = st.slider("Max Discount Allowed (d_A, d_B)", 0.0, 0.7, 0.5, 0.05)
+    max_discount = st.slider("Max Discount Allowed", 0.0, 0.7, 0.5, 0.05)
 with colY:
     step = st.select_slider("Discount Grid Step", [0.01, 0.02, 0.05, 0.1], value=0.02)
 with colZ:

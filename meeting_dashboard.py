@@ -266,12 +266,12 @@ st.markdown("---")
 # Optimization Only (no manual scenario)
 # -------------------------
 
-st.header("Optimized Scenario (Automatic Only)")
+st.header("Optimized Scenario")
 
 st.markdown(
     """
 Click **Run Optimization** to search over discount rates for Bourbon and Rye.  
-For each pair (d_A, d_B), the model chooses the merchandise spend **M** that best matches your target unit costs.
+The model chooses the merchandise spend **M** that best matches your target unit costs.
 """
 )
 
